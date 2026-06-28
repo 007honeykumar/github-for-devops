@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  git status
   228  cd .
   229  cd ..
@@ -58,3 +59,45 @@
   284  rm -f index.html 
   285  git status 
 this is some new changes
+=======
+   git status
+   git add testing.txt 
+   git rm --cache index.html 
+   git rm --cache .
+   git status
+   git comit -m "added testing files"
+   git comit -m "added index files"
+   git commit -m "added index files"
+   git rm --cache ..
+   git restore --staged .
+   git rm --cached -r .
+   git status 
+   git log 
+   git add index.html 
+   git config --globel user.name honey
+   git config --globel user.name "honey"
+   git commit -m "added index files"
+   git config --global user.name "honey"
+   git status 
+   rm -f index.html 
+   git status 
+   git remote set-url origin https://github.com/007honeykumar/github-for-devops
+   git push origin master
+   git add github-for-devops/
+   git commit -m  "added github-for-devops"
+   git config --global user.name "honey"
+   git commit -m  "added github-for-devops"
+   git config --global user.name "honey"
+   git status 
+   git add git_commands.txt 
+   git add index.html 
+   git status 
+   git remote set-url origin https://github.com/007honeykumar/github-for-devops
+   git push origin master
+   git commit -m "Initial commit"
+   git config --global --list
+   git config --global user.email "007honeykumar@gmail.com"
+   git config --global --list
+   git commit -m "Initial commit"
+
+>>>>>>> 4a0470d (update git commands)
