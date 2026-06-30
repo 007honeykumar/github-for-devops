@@ -1,0 +1,103 @@
+<<<<<<< HEAD
+ git status
+  228  cd .
+  229  cd ..
+  230  ls
+  231  git status'
+  232  git status
+  233  cd .git/
+  234  ls
+  235  echo "Hello dosto" > testing.txt
+  236  git status
+  237  cd ..
+  238  git sta
+  239  git status
+  240  cd .git/
+  241  ls
+  242  git add testing.txt 
+  243  cd ..
+  244  ls
+  245  git status 
+  246  git add index.html 
+  247  git status 
+  248  gi rm --cache
+  249  git rm --cache
+  250  git rm --cache index.html 
+  251  git status 
+  252  git add .
+  253  git status
+  254  git rm --cache .
+  255  git status
+  256  git status --cache .
+  257  git rm --cache .
+  258  git comit -m "added testing files"
+  259  git comit -m "added index files"
+  260  git commit -m "added index files"
+  261  git status
+  262  git rm --cache ...
+  263  git rm --cache .
+  264  git rm --cache 
+  265  git rm --cache ..
+  266  git rm --cache -r
+  267  git rm --cache 
+  268  git rm --cache .
+  269  git restore --staged.
+  270  git restore --staged .
+  271  git status
+  272  git restore --staged .
+  273  git rm --cached -r .
+  274  git status 
+  275  git log 
+  276  git add index.html 
+  277  git status 
+  278  git commit -m "added index files"
+  279  git config --globel user.name honey
+  280  git config --globel user.name "honey"
+  281  git commit -m "added index files"
+  282  git config --global user.name "honey"
+  283  git status 
+  284  rm -f index.html 
+  285  git status 
+this is some new changes
+=======
+   git status
+   git add testing.txt 
+   git rm --cache index.html 
+   git rm --cache .
+   git status
+   git comit -m "added testing files"
+   git comit -m "added index files"
+   git commit -m "added index files"
+   git rm --cache ..
+   git restore --staged .
+   git rm --cached -r .
+   git status 
+   git log 
+   git add index.html 
+   git config --globel user.name honey
+   git config --globel user.name "honey"
+   git commit -m "added index files"
+   git config --global user.name "honey"
+   git status 
+   rm -f index.html 
+   git status 
+   git remote set-url origin https://github.com/007honeykumar/github-for-devops
+   git push origin master
+   git add github-for-devops/
+   git commit -m  "added github-for-devops"
+   git config --global user.name "honey"
+   git commit -m  "added github-for-devops"
+   git config --global user.name "honey"
+   git status 
+   git add git_commands.txt 
+   git add index.html 
+   git status 
+   git remote set-url origin https://github.com/007honeykumar/github-for-devops
+   git push origin master
+   git commit -m "Initial commit"
+   git config --global --list
+   git config --global user.email "007honeykumar@gmail.com"
+   git config --global --list
+   git commit -m "Initial commit"
+
+>>>>>>> 4a0470d (update git commands)
